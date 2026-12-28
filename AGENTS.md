@@ -47,6 +47,12 @@ This repository is the canonical source of truth for the new scalable map produc
 - If verification cannot run, explain the blocker and what remains unverified.
 - Final reports must list changed files, commands run, what passed, what failed, and remaining risk.
 
+## Prevent Duplicate Agent PRs
+
+- Scheduled and recurring scans are report-only. Do not create branches, commits, issues or pull requests from a scan. Report findings with links to existing work.
+- Before starting an explicitly requested implementation, check current main and search open and closed issues and PRs by affected behavior and file. Reuse the existing issue and active task branch/PR. If someone else owns the work, stop and report the match.
+- If already fixed or previously declined, stop unless new evidence justifies revisiting it. For new work, claim one scoped issue and recheck for another active PR before pushing. Keep generator journals, development logs and incidental lockfile changes out of the diff.
+
 ## Generated PR Cleanup
 
 - Do not close generated PRs or delete generated branches as noise until the underlying content has been classified.
